@@ -1,0 +1,25 @@
+:root{
+  /* Colores */
+  --bosque:#0E3B34; --bosque-profundo:#082722; --lima:#C5E45A; --crema:#F7F5EE;
+  --blanco:#FFFFFF; --tinta:#14201D; --gris:#5B6B66; --niebla:#E4EAE3; --coral:#E8836A;
+  /* Tipografía */
+  --font: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Formas */
+  --r-boton:999px; --r-tarjeta:16px; --r-imagen:20px;
+  --contenedor:1180px; --seccion:clamp(4rem,8vw,7rem);
+  --sombra:0 10px 30px rgba(14,59,52,.10);
+}
+@font-face{font-family:"DM Sans";font-weight:400;font-display:swap;src:url(fuentes/dm-sans-400.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:500;font-display:swap;src:url(fuentes/dm-sans-500.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:700;font-display:swap;src:url(fuentes/dm-sans-700.woff2) format("woff2")}
+body{font-family:var(--font);color:var(--tinta);background:var(--crema);line-height:1.65;font-size:1.0625rem}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.btn{display:inline-block;font-weight:700;padding:.9rem 1.6rem;border-radius:var(--r-boton);text-decoration:none;transition:transform .2s,background .2s}
+.btn-primario{background:var(--lima);color:var(--bosque)} .btn-primario:hover{transform:translateY(-2px)}
+.btn-oscuro{background:var(--bosque);color:var(--blanco)}
+.btn-borde{border:2px solid var(--bosque);color:var(--bosque)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.subrayado-lima{background:linear-gradient(transparent 62%,var(--lima) 62%)}
+/* Arte fluido (detalle de marca): usar solo como fondo de hero, banda de números y cierre. Máx. 1 por pantalla. */
+.fx-fluido-oscuro{background:var(--bosque) url(texturas/fluido-oscuro.svg) center/cover no-repeat;color:var(--blanco)}
+.fx-fluido-claro{background:linear-gradient(90deg,var(--crema) 40%,rgba(247,245,238,0) 68%),url(texturas/fluido-claro.svg) right top/auto 100% no-repeat,var(--crema)}
